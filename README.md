@@ -2,6 +2,12 @@
 
 # Lofi Studio Pro
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="lofi-studio-pro — A lofi beat machine that runs entirely in the browser. Six tracks, nine ambience layers, live tape chain — offline-first PWA, no samples, no account." width="100%">
+</p>
+<!-- visual:end -->
+
 **A lofi beat machine that runs entirely in your browser.** Six tracks, sixteen steps, nine ambience layers and a live tape chain — all synthesised on the fly, no samples, no account, no server.
 
 [**▶ Open the app**](https://drsamonline.github.io/lofi-studio-pro/) · [Landing page](https://drsamonline.github.io/lofi-studio-pro/landing.html) · [Report a bug](https://github.com/drsamonline/lofi-studio-pro/issues)
