@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="lofi-studio-pro — A lofi beat machine that runs entirely in the browser. Six tracks, nine ambience layers, live tape chain — offline-first PWA, no samples, no account." width="100%">
+  <img src="assets/readme/card.svg" alt="lofi-studio-pro: A lofi beat machine that runs entirely in the browser. Six tracks, nine ambience layers, live tape chain - offline-first PWA, no samples, no account." width="100%">
 </p>
 <!-- visual:end -->
 
