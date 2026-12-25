@@ -44,3 +44,25 @@ jobs:
         with:
           name: test-results
           path: tests/results.json
+
+  # The five checks, run where the code changes. A check run by a sweep is a check that runs once.
+  # Self-contained: its own checkout, Python, `websocket-client` and Node. The suite drives a real
+  # browser over the DevTools websocket; a GitHub runner has Chrome, which is what it attaches to.
+  gate-kit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install websocket-client, which the browser suite needs
+        run: python3 -m pip install --quiet websocket-client
+      - name: The five checks, pinned to gate-kit's canonical commit
+        run: |
+          git clone --quiet https://github.com/drsamonline/gate-kit /tmp/gate-kit
+          git -C /tmp/gate-kit checkout --quiet 67be0cae27e2a9bfcc18ffc3583103eb1673131e
+          node /tmp/gate-kit/gate-kit.js links meta claims docs assets
